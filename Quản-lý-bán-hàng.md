@@ -18,4 +18,5 @@ Yêu cầu:
 - Có liệt kê các đơn hàng trong hệ thống, ..
 ```
 # 1. Yêu cầu sơ đồ khối
-## 1.1 Biểu đồ thành phần UML
+## 1.1 UML Class Diagram
+
