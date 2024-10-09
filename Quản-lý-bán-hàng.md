@@ -9,7 +9,6 @@ Thành viên:
 # Bài tập lớn: Bài 06
 ```
 Yêu cầu:
-- Giao diện cửa sổ JavaFX.
 - Có chức năng quản lý sản phẩm (mã, tên, giá, …).
 + Thêm, sửa, xóa sản phẩm.
 - Có chức năng quản lý đơn hàng.
