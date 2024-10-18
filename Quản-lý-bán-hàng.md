@@ -11,10 +11,14 @@ Thành viên:
 Yêu cầu:
 - Có chức năng quản lý sản phẩm (mã, tên, giá, …).
 + Thêm, sửa, xóa sản phẩm.
-- Có chức năng quản lý đơn hàng.
-+ Thêm, sửa, xóa đơn hàng.
-+ Mỗi đơn hàng có thể chứa nhiều sản phẩm 
-- Có liệt kê các đơn hàng trong hệ thống, ..
+- Có chức năng quản lý người dùng.
++ Thêm, sửa, xóa người dùng.
+- Có chức năng quản lý loại sản phẩm.
++ Thêm, sửa, xóa loại sản phẩm.
+- Có chức nằng quản lý quyền sử dụng.
++ Thêm, sửa, xóa quyền sử dụng.
+- Có chức năng quản lý nhân viên.
++ Thêm, sửa, xóa nhân viên.
 ```
 # 1. Yêu cầu sơ đồ khối
 
